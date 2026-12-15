@@ -23,7 +23,7 @@ File Integrity Monitoring is an essential security control that supports the Int
 
 ## 🔑 Key Concepts
 CIA Triad
-- Confidentiality: Protecting information from unauthorized access.
+- **Confidentiality:** Protecting information from unauthorized access.
 
 - Integrity: Ensuring data remains accurate, consistent, and unaltered unless modified by authorized users.
 
