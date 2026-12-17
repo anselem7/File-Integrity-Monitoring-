@@ -27,7 +27,7 @@ CIA Triad
 
 - **Integrity:** Ensuring data remains accurate, consistent, and unaltered unless modified by authorized users.
 
-- Availability: Ensuring systems and data remain accessible when needed.
+- **Availability:** Ensuring systems and data remain accessible when needed.
 
 - File Integrity Monitoring (FIM): File Integrity Monitoring tracks critical files and detects unauthorized changes by comparing current file hashes against a known trusted baseline.
 
