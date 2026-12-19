@@ -31,7 +31,7 @@ CIA Triad
 
 - **File Integrity Monitoring (FIM):** File Integrity Monitoring tracks critical files and detects unauthorized changes by comparing current file hashes against a known trusted baseline.
 
-- Hashing: A cryptographic hash acts as a digital fingerprint for a file. Even a minor modification to a file produces a significantly different hash value, making hashing an effective method for integrity verification.
+- **Hashing:** A cryptographic hash acts as a digital fingerprint for a file. Even a minor modification to a file produces a significantly different hash value, making hashing an effective method for integrity verification.
 
 ## 🗂️ Project Structure
 ```
