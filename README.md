@@ -46,7 +46,7 @@ Project Folder/
 └── fim.ps1
 ```
 ## 📂 Components
-- fim.ps1:	Main monitoring script.
+- **fim.ps1:**	Main monitoring script.
 - baseline.txt:	Stores file paths and corresponding hashes.
 - files/:	Directory containing monitored files.
 
