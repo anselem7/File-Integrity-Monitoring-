@@ -1,5 +1,5 @@
 # File Integrity Monitor (FIM)
-##  🔝 Introduction
+##   Introduction
 
 This project demonstrates the implementation of a File Integrity Monitoring (FIM) system using PowerShell. The tool monitors files for unauthorized changes by comparing their current cryptographic hashes against a previously established baseline.
 
@@ -79,7 +79,7 @@ C:\files\test.txt|HASH_VALUE
 When monitoring begins:
 
 - The script reads baseline.txt.
-- Each line is split using the pipe (|) delimiter.
+- Each line is split using the pipe “|” delimiter.
 - File paths and hashes are stored in a PowerShell hash table.
 
 Example:
