@@ -149,7 +149,8 @@ Remove-Item
 - Cryptographic Hashing
 - Automation
 - File System Monitoring
-- Data Structures (Hash Tables)ons Concepts
+- Data Structures (Hash Tables)
+- Security Operations Concepts
 - Incident Detection Techniques
 
 ## ✍️ Learning Outcomes
